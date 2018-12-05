@@ -1,1 +1,1 @@
-Welcome to the open-api-3-boilerplate wiki! asdfasdfasd
+Welcome to the open-api-3-boilerplate wiki
